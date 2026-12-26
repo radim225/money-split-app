@@ -2,12 +2,6 @@
 
 A clean, modern iOS app for splitting group expenses among friends — inspired by Settle Up.
 
-## Screenshots
-
-_Coming soon_
-
----
-
 ## Architecture
 
 **Pattern:** MVVM (Model-View-ViewModel)
